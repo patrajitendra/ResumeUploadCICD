@@ -6,7 +6,7 @@ import shutil
 app = FastAPI(
     title="File Upload API",
     description="API for uploading PDF files",
-    version="1.0.0"
+    version="2.0.0"
 )
 
 UPLOAD_FOLDER = "uploads"
@@ -18,7 +18,7 @@ os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 @app.get("/")
 async def home():
     return {
-        "message": "Welcome to the File Upload API"
+        "message": "Welcome to the File Upload API Version 2.0"
     }
 
 
